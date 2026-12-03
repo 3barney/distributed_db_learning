@@ -1,5 +1,7 @@
 # Explain
 
+> **Defend from memory.** What quantity strictly decreases after each unsuccessful comparison in your binary search, even on its last iteration?
+
 ## Day 7 · Write the short report
 
 Use these prompts to finish the three [deliverables](README.md#deliverables). The paths below start at the repository root.

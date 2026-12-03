@@ -14,6 +14,8 @@
 
 ## Study guides
 
+[Weekly Socratic tutor](tutor.md) · [Skill map and saved session](assignment.md#tutor-record)
+
 [Read](read.md) · [Code](code.md) · [Evaluate](evaluate.md) · [Explain](explain.md) · [Assignment](assignment.md)
 
 ## Deliverables

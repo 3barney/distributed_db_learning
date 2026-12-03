@@ -1,5 +1,7 @@
 # Read · Go, computational thinking, and correctness
 
+> **Predict before the reading.** Before watching the sorting lecture, how would you draw merge sort’s successive splits for seven elements?
+
 ## Watch
 
 - **Day 2.** Watch [MIT 6.006, Lecture 1 · Algorithms and Computation](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-1-algorithms-and-computation/). Pause at the model of computation. For binary search, define the input size and one operation you could count independently of wall-clock time.

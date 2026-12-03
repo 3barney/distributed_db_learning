@@ -1,5 +1,7 @@
 # Code
 
+> **Trace before building.** In [2, 5, 9, 14, 20], searching for 7 just inspected 9. Which indices can your next search interval discard?
+
 ## Starter files
 
 - [Search and sort](../../code/internal/algolab/algorithms.go) — Fill in `LinearSearch`, `BinarySearch`, `InsertionSort`, and `MergeSort`. Both searches return an index and a found flag. `InsertionSort` mutates its input, and `MergeSort` returns its result. Document which matching index your searches may return.

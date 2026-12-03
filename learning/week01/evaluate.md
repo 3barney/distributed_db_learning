@@ -1,5 +1,7 @@
 # Evaluate
 
+> **Predict before checking.** With distinct keys and a linear search that returns at its first match, what shape do you predict for the comparison-count plot if every target is the first element?
+
 ## Day 5 · Compare results
 
 - For each search, check that a reported index is in bounds and holds the target. For a standard-library reference on Go 1.18, run `sort.SearchInts` on a sorted copy of the input and check whether its insertion point contains the target. On duplicate values, test the index guarantee you chose. Give binary search sorted data.

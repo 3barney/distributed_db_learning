@@ -4,6 +4,8 @@ Check each task as you finish it. Write in the spaces provided or link to the se
 
 [Study checklist](README.md) · [Read](read.md) · [Code](code.md) · [Evaluate](evaluate.md) · [Explain](explain.md)
 
+[Start a Socratic session](tutor.md) · [Resume at the saved question](#session-handoff) · [Record evidence](#evidence-log)
+
 <details>
 <summary>Seven-day study plan · 13 hours</summary>
 
@@ -161,6 +163,50 @@ Record results in the [Week 1 evaluation record](../docs/benchmarks/week01.md). 
 - [ ] [learning/docs/benchmarks/week01.md](../docs/benchmarks/week01.md) — Record the input sizes, benchmark methodology, and measured results. Compare the observed growth with your analysis and explain any deviations you can account for.
 
 - [ ] Submit the [algorithm package](../../code/internal/algolab/algorithms.go) with all four algorithms, table-driven and randomized tests, benchmarks, and the search-comparison plot.
+
+## Tutor record
+
+[Week 1 tutor guide](tutor.md) · [Level definitions](../tutor.md#score-demonstrated-skills) · [Year progress record](../progress.md)
+
+Record observed work here as the session proceeds. Start each skill unassessed. The default target is 4/5, or 5/5 when the learner requests full mastery. Give each check its own evidence ID. Link to work already submitted above.
+
+### Skill map
+
+| Skill | Earned level | Check IDs, including delayed recall | Final oral check |
+| --- | --- | --- | --- |
+| Go tests and benchmarks | Unassessed | | |
+| Linear search | Unassessed | | |
+| Binary-search correctness | Unassessed | | |
+| Insertion sort, merge sort and their costs | Unassessed | | |
+| Randomized reference tests | Unassessed | | |
+| Benchmark interpretation | Unassessed | | |
+
+### Evidence log
+
+Add a row for each diagnostic, practice attempt, independent check, or later recall. Mark any help used. Record the prediction before the run and the observed result afterward. For oral checks, quote or summarize the reasoning the learner actually gave.
+
+| ID and date | Skill and check type | Prompt or prediction | Observed answer, output, or link | Help used | Verdict or level change |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+### Session handoff
+
+| Field | Saved state |
+| --- | --- |
+| Session date, stage, and chosen target | |
+| Current focus and material covered | |
+| Latest answer and associated evidence ID | |
+| Exact pending question and answer status | |
+| Observed misconception or missing evidence | |
+| Next action or later recall | |
+
+### Assessment outcome
+
+**Integrative problem and verdict** — _Link to the evidence log and record the result._
+
+**Deliverables and critical checks** — _Point to the submitted artifacts and any outstanding check._
+
+**Skills to revisit** — _Name the weakest area supported by the evidence and when to check it again._
 
 ## Submit for review
 
